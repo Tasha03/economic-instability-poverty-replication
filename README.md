@@ -1,6 +1,6 @@
 # Replication package: "Economic Instability and Poverty"
 
-Natasha A. D'Cruze, Joshua D. Merfeld and Jonathan Morduch
+Natasha A. D'cruze, Joshua D. Merfeld and Jonathan Morduch
 
 Corresponding author: Jonathan Morduch (jonathan.morduch@nyu.edu)
 
