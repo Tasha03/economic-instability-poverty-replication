@@ -6,14 +6,15 @@ Corresponding author: Jonathan Morduch (jonathan.morduch@nyu.edu)
 
 ## Contents
 
-| Folder | What it holds |
+| File | What it is |
 |---|---|
-| `code/` | `replication_economic_instability_and_poverty.R`, the single script that reproduces every table and figure in the paper and the SI Appendix |
-| `data/` | `cpi_116.xlsx`, the state-level Consumer Price Index (rural and urban) published by the Ministry of Statistics and Programme Implementation (MoSPI), used to deflate income and expenditure |
-| `figures/main/` | Figures 1 to 4 of the paper, as produced by the script |
-| `figures/SI/` | SI Appendix figures produced by the script |
-| `tables/main/` | Output files for Tables 1 and 2 and the numbers behind Figure 4 |
-| `tables/SI/` | Output files for SI Appendix tables |
+| `replication_economic_instability_and_poverty.R` | The single script that reproduces every table and figure in the paper and the SI Appendix |
+| `cpi_116.xlsx` | State-level Consumer Price Index (rural and urban) published by the Ministry of Statistics and Programme Implementation (MoSPI), used to deflate income and expenditure |
+| `README.md` | This file |
+
+Figures and tables are not included; running the script reproduces all of them and saves them to `BASE_DIR`.
+
+The CPHS microdata are proprietary and are not included (see Data access).
 
 ## Data access
 
@@ -27,7 +28,7 @@ The script needs three sets of CPHS monthly files (CSV), covering the reference 
 
 The script drops any months after December 2024, so files covering later months can stay in the folders.
 
-The CPI file is public data and is included in `data/`.
+The CPI file is public data and is included in this repository.
 
 ## Setup
 
@@ -40,7 +41,7 @@ The CPI file is public data and is included in `data/`.
        aspirational/
    ```
 
-2. Copy `data/cpi_116.xlsx` into the project folder (`BASE_DIR` below).
+2. Copy `cpi_116.xlsx` into the project folder (`BASE_DIR` below).
 
 3. Open the script and fill in the three paths at the top:
 
@@ -102,6 +103,6 @@ In Table 2, "worst (best) wave as share of average" is the weighted mean of wors
 | Table S8: Sample composition across analysis stages | 4.3 | `sample_composition_and_2024_poverty_<date>.xlsx`, sheet "1 Sample composition" |
 | Figures S6 to S8: Robustness using all months | 4.5 | `Sensitivity_allMonths_untrimmed_*.png` |
 | Table S12: Construction of the analysis sample | Part 1 (section 1.2) | printed to the console as "SI sample-construction table" |
-| Tables S13 and S14: Tables 1 and 2 with the non-response adjustment factor | 4.1 | files in `SI_nonresponse/` (included here as `SI_Table_S13_*.xlsx` and `SI_Table_S14_*.xlsx`) |
+| Tables S13 and S14: Tables 1 and 2 with the non-response adjustment factor | 4.1 | files in `SI_nonresponse/` |
 
 Not produced by the script: Figure S4 (interview schedule diagram, drawn in LaTeX), Figure S5 (seam bias by month of interview), and Tables S9, S10, S11 and S15 (taken from CMIE's survey documentation and response-rate statistics).
